@@ -2,6 +2,40 @@
 
 **A Power BI dashboard analysing 31 days of sales activity** across 3 stores — built to identify revenue drivers, customer purchasing patterns, and opportunities for business improvement.
 
+## Business Problem
+
+Aurora Thread Boutique operates across three retail stores and serves customers across different product categories, customer segments, and payment methods. With sales data generated across these areas, there is a need for a clear and centralised view of business performance.
+
+This project uses **Power BI** to analyse sales data and provide visibility into key performance indicators, revenue drivers, product performance, customer behaviour, and store-level performance.
+
+The dashboard enables stakeholders to answer the following key business questions:
+## Business Questions
+
+1. **Revenue Performance**
+   - What is the overall revenue generated during the period analysed?
+   - How does revenue vary across the three stores?
+
+2. **Product Performance**
+   - Which product categories generate the most revenue?
+   - Which individual products are the top revenue contributors?
+   - Are there products or categories that may require further attention?
+
+3. **Customer Analysis**
+   - Which customer segments contribute the most to revenue?
+   - How do purchasing patterns differ across customer segments?
+
+4. **Payment Behaviour**
+   - Which payment methods are most commonly used by customers?
+   - What proportion of sales revenue is associated with each payment method?
+
+5. **Sales Trends**
+   - How does sales performance change over the period analysed?
+   - Are there noticeable peaks, declines, or patterns in revenue and sales volume?
+
+6. **Business Opportunities**
+   - What key insights can be identified from the sales data?
+   - What opportunities exist to improve sales performance and support data-driven decision-making?
+
 [![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?logo=powerbi&logoColor=black)](#)
 [![Status](https://img.shields.io/badge/status-complete-brightgreen)](#)
 [![Revenue](https://img.shields.io/badge/revenue_analysed-%24288K-9C4FA6)](#)
@@ -39,10 +73,13 @@ This dashboard was developed to analyse 31 days of sales activity for Aurora Thr
 
 ## ✅ Recommendations
 
-1. **Maintain strong inventory levels for Accessories** — the clear top-performing category and primary revenue driver.
-2. **Encourage digital payment adoption through targeted promotions** — Online Pay is already near-parity with Cash; a modest push could tip digital payments into the clear majority.
-3. **Leverage high-performing Unisex products to support cross-selling opportunities** — the largest single revenue segment, well-positioned as an anchor for bundling with Clothing and Footwear.
-4. **Review the lowest-performing SKUs** in the Revenue by Product breakdown for potential consolidation or promotional support.
+1. **Maintain strong inventory levels for Accessories** — the clear top-performing category and primary revenue driver. Management should prioritise availability of high-performing accessory SKUs to protect revenue performance.
+
+2. **Continue supporting digital payment adoption** — Online Pay is already near-parity with Cash, indicating strong customer uptake. The business could monitor digital payment trends and explore targeted initiatives to encourage further adoption.
+
+3. **Leverage the strong performance of Unisex products** — Unisex represents the largest revenue segment at **41.9%**. Management could explore cross-selling and bundling opportunities with complementary Clothing and Footwear products.
+
+4. **Review lower-performing SKUs** — the lowest-performing products generated significantly less revenue than the top-performing products. Management should assess whether these products require promotional support, repositioning, pricing adjustments, or potential consolidation.
 
 ## 🛠️ Tools Used
 
@@ -53,11 +90,14 @@ This dashboard was developed to analyse 31 days of sales activity for Aurora Thr
 ## 📁 Repository Contents
 
 ```
-├── AURORA_THREAD_BOUTIQUE_DASHBOARD.pbix   # Power BI source file — open in Power BI Desktop
-├── assets/
-│   ├── dashboard_overview.png               # Full dashboard screenshot
-│   └── social_preview.png                   # Repo social preview banner
-└── README.md
+Aurora-Thread-Boutique-Dashboard/
+│
+├── AURORA_THREAD_BOUTIQUE_DASHBOARD.pbix
+├── README.md
+│
+└── assets/
+    ├── dashboard_overview.png
+    └── social_preview.png
 ```
 
 > 📥 **[Download the Power BI file](./AURORA_THREAD_BOUTIQUE_DASHBOARD.pbix)** to explore the dashboard interactively — filter by product category, gender, payment method, or store.
