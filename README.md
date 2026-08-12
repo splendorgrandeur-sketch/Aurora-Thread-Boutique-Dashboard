@@ -10,7 +10,7 @@
 
 ## 📊 Dashboard
 
-![Aurora Thread Boutique Dashboard](./assets/dashboard_overview.png)
+![Aurora Thread Boutique Dashboard](./dashboard_overview.png)
 
 📥 **[Download the .pbix file](./AURORA_THREAD_BOUTIQUE_DASHBOARD.pbix)** to open the live, interactive dashboard in Power BI Desktop.
 
@@ -68,6 +68,6 @@ This project demonstrates how operational retail data can be transformed into ac
 
 ---
 
-*Part of a broader data analytics portfolio spanning SQL, Power BI, and Excel capstone projects.*
+*Part of a broader data analytics portfolio spanning SQL, Power BI, and Excel capstone projects. Connect with me on [LinkedIn](https://www.linkedin.com/in/splendorgrandeur/) or check out my other work.*
 
 #PowerBI #DataAnalytics #Amdari #SQL #BusinessIntelligence #DataVisualization #RetailAnalytics #DashboardDesign #BusinessAnalysis #DAX #PowerQuery #AnalyticsPortfolio
